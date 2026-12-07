@@ -1,5 +1,5 @@
 # https://www.keycloak.org/server/containers
-FROM quay.io/keycloak/keycloak:26.8.2-3
+FROM quay.io/keycloak/keycloak:26.8.2-4
 
 ENV KC_DB=postgres
 ENV KC_HOSTNAME=localhost
